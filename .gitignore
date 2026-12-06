@@ -1,0 +1,11 @@
+# Large local artefacts: referenced by URL / path in REPORT.md and SOURCES.md, never committed.
+# NOTE: git does not support trailing comments on pattern lines; keep comments on their own lines.
+
+# llamafile 0.10.7 (367 MB) + llama.cpp b12977 Windows Vulkan build (39 MB zip)
+bin/
+# Qwen4-35B-A3B GGUFs (~38 GB) and metadata-only test files
+models/
+# shallow clone of mozilla-ai/llamafile (upstream repo + commit hashes cited instead)
+research/llamafile/
+# generated long-context test prompts (reproducible: scripts/make-needle-prompt.ps1)
+logs/needle-*.txt

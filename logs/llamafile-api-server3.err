@@ -1,0 +1,20 @@
+0.00.000.921 I srv   server_main: initializing ...
+0.00.001.994 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.002.039 I srv  init_listene: The UI is disabled
+0.00.002.039 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.002.081 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.024.126 W srv  server_run_i: sandbox: not supported on this OS
+0.00.025.872 I srv    load_model: loading model '/C/Users/user/llama-cpp-tiny/models/LFM3-1.7B-Q4_K_M.gguf'
+0.00.369.498 I cmn          init: llama threadpool init, n_threads = 16
+0.00.473.643 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'
+0.00.478.830 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.00.478.859 I srv  server_run_i: model loaded
+0.00.478.862 I srv  server_on_li: listening on http://127.0.0.1:8096
+0.02.545.697 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.02.545.998 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.03.090.511 I slot print_timing: id  0 | task 0 | prompt eval time =     103.82 ms /    22 tokens (    4.72 ms per token,   211.91 tokens per second)
+0.03.090.526 I slot print_timing: id  0 | task 0 |        eval time =     440.64 ms /    22 tokens (   20.98 ms per token,    47.66 tokens per second)
+0.03.090.527 I slot print_timing: id  0 | task 0 |       total time =     544.46 ms /    44 tokens
+0.03.090.528 I slot print_timing: id  0 | task 0 |    graphs reused =         21
+0.03.090.529 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.03.090.570 I slot      release: id  0 | task 0 | stop processing: n_tokens = 43, truncated = 0

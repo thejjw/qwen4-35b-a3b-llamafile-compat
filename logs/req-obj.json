@@ -1,0 +1,1 @@
+{"messages":[{"content":"Return a JSON object with keys city and country for France capital.","role":"user"}],"max_tokens":256,"temperature":0,"model":"probe","seed":42,"response_format":{"type":"json_object"}}

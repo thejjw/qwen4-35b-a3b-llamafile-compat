@@ -1,0 +1,1 @@
+{"messages":[{"content":"List the first five prime numbers.","role":"user"}],"chat_template_kwargs":{"enable_thinking":false},"max_tokens":96,"temperature":0,"model":"qwen4","seed":42}

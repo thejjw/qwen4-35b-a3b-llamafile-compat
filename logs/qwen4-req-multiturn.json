@@ -1,0 +1,1 @@
+{"messages":[{"content":"My favourite number is 7.","role":"user"},{"content":"Noted.","role":"assistant"},{"content":"What is my favourite number?","role":"user"}],"chat_template_kwargs":{"enable_thinking":false},"max_tokens":96,"temperature":0,"model":"qwen4","seed":42}

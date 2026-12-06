@@ -1,0 +1,6 @@
+20:23:32 start exe=C:\workspace\bin\llamafile-0.10.7.exe
+20:23:32 waiting for server on http://127.0.0.1:8223
+20:23:47 ready=True after 8 polls
+20:23:47 request written (131151 bytes)
+20:23:47 curl started
+20:24:17 curl finished

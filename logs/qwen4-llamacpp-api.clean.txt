@@ -1,0 +1,48 @@
+ï»¿=== Qwen4 API suite (llamacpp) 2026-12-06T21:00:00 ===
+server ready=True pid=44772
+--- GET /v1/models ---
+{"models":[{"name":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","model":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","modified_at":"","size":"","digest":"","type":"model","description":"","tags":[""],"capabilities":["completion"],"parameters":"","details":{"parent_model":"","format":"gguf","family":"","families":[""],"parameter_size":"","quantization_level":""}}],"object":"list","data":[{"id":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","aliases":["C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf"],"tags":[],"object":"model","architecture":{"input_modalities":["text"],"output_modalities":["text"]},"created":1796558416,"owned_by":"llamacpp","meta":{"vocab_type":2,"n_vocab":248320,"n_ctx":32768,"n_ctx_train":1048576,"n_embd":2048,"n_params":56376690560,"size":35173580288,"ftype":"Q4_K - Medium"}}]}
+--- chat ---
+{"choices":[{"finish_reason":"stop","index":0,"message":{"role":"assistant","content":"The first five prime numbers are:\n\n1. **2**\n2. **3**\n3. **5**\n4. **7**\n5. **11**\n\nA prime number is a whole number greater than 1 that has exactly two distinct factors: 1 and itself."}}],"created":1796558419,"model":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","system_fingerprint":"b12977-1579b0254","object":"chat.completion","usage":{"completion_tokens":63,"prompt_tokens":30,"total_tokens":93,"prompt_tokens_details":{"cached_tokens":0}},"id":"chatcmpl-iq0RY6gylO1hv0b1BigvE4TQSh0Lhg1c","timings":{"cache_n":0,"prompt_n":30,"prompt_ms":1534.349,"prompt_per_token_ms":51.14496666666666,"prompt_per_second":19.552266140232764,"predicted_n":63,"predicted_ms":1367.234,"predicted_per_token_ms":22.05216129032258,"predicted_per_second":45.34702911132988}}
+--- anthropic ---
+{"id":"chatcmpl-oLJIqtKXXUeSnn75IMCCsJLH3UQIAhBV","type":"message","role":"assistant","content":[{"type":"text","text":"The first five prime numbers are:\n\n1. **2**\n2. **3**\n3. **5**\n4. **7**\n5. **11**\n\nA prime number is a whole number greater than 1 that has exactly two distinct factors: 1 and itself."}],"model":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","stop_reason":"end_turn","stop_sequence":null,"usage":{"cache_read_input_tokens":26,"input_tokens":4,"output_tokens":63},"timings":{"cache_n":26,"prompt_n":4,"prompt_ms":64.764,"prompt_per_token_ms":16.191,"prompt_per_second":61.762707677104565,"predicted_n":63,"predicted_ms":1355.581,"predicted_per_token_ms":21.864209677419353,"predicted_per_second":45.73684641493205}}
+--- tools ---
+{"choices":[{"finish_reason":"tool_calls","index":0,"message":{"role":"assistant","content":"I'll check the weather in Paris for you.","tool_calls":[{"type":"function","function":{"name":"get_weather","arguments":"{\"city\":\"Paris\"}"},"id":"60U487EklFGprFmAV8eg9wxzBKD95ZZU"}]}}],"created":1796558422,"model":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","system_fingerprint":"b12977-1579b0254","object":"chat.completion","usage":{"completion_tokens":36,"prompt_tokens":181,"total_tokens":217,"prompt_tokens_details":{"cached_tokens":0}},"id":"chatcmpl-1cjqRI4cYvuXsyBl42UNycBwqwhHGCwx","timings":{"cache_n":0,"prompt_n":181,"prompt_ms":484.545,"prompt_per_token_ms":2.6770441988950275,"prompt_per_second":373.5463166475766,"predicted_n":36,"predicted_ms":765.269,"predicted_per_token_ms":21.86482857142857,"predicted_per_second":45.735551812499914}}
+tool_calls: {"type":"function","function":{"name":"get_weather","arguments":"{\"city\":\"Paris\"}"},"id":"zXSwGK5sJxzHj0Q5VnuTMgnRk7bvq1Z1"}
+--- tools-followup ---
+{"choices":[{"finish_reason":"stop","index":0,"message":{"role":"assistant","content":"The weather in Paris is currently:\n- Temperature: 11,%‘%C\n- Conditions: Rain\n\nIt looks like a rainy day in Paris!"}}],"created":1796558423,"model":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","system_fingerprint":"b12977-1579b0254","object":"chat.completion","usage":{"completion_tokens":31,"prompt_tokens":244,"total_tokens":275,"prompt_tokens_details":{"cached_tokens":216}},"id":"chatcmpl-5aUzp3p3C23oyOnPEl4woxf0BcarEoLQ","timings":{"cache_n":216,"prompt_n":28,"prompt_ms":198.717,"prompt_per_token_ms":7.097035714285715,"prompt_per_second":140.90389850893482,"predicted_n":31,"predicted_ms":672.995,"predicted_per_token_ms":22.43316666666667,"predicted_per_second":44.5768542113983}}
+--- json_schema ---
+{"choices":[{"finish_reason":"stop","index":0,"message":{"role":"assistant","content":"{\n  \"city\": \"Paris\",\n  \"population_millions\": 2.1\n}"}}],"created":1796558424,"model":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","system_fingerprint":"b12977-1579b0254","object":"chat.completion","usage":{"completion_tokens":23,"prompt_tokens":34,"total_tokens":57,"prompt_tokens_details":{"cached_tokens":0}},"id":"chatcmpl-qlZ0baGoP3u8SxRNrAIVHDSCk8K6NAVZ","timings":{"cache_n":0,"prompt_n":34,"prompt_ms":353.191,"prompt_per_token_ms":10.387970588235293,"prompt_per_second":96.265193620449,"predicted_n":23,"predicted_ms":540.291,"predicted_per_token_ms":24.55868181818182,"predicted_per_second":40.718797833019615}}
+--- multiturn ---
+{"choices":[{"finish_reason":"stop","index":0,"message":{"role":"assistant","content":"Your favourite number is 7."}}],"created":1796558425,"model":"C:\\workspace\\models\\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","system_fingerprint":"b12977-1579b0254","object":"chat.completion","usage":{"completion_tokens":8,"prompt_tokens":51,"total_tokens":59,"prompt_tokens_details":{"cached_tokens":13}},"id":"chatcmpl-sdgrdbppiOkrkdYPetDUZKjaRW6nENym","timings":{"cache_n":13,"prompt_n":38,"prompt_ms":314.958,"prompt_per_token_ms":8.288368421052633,"prompt_per_second":120.65100743591208,"predicted_n":8,"predicted_ms":158.123,"predicted_per_token_ms":22.589,"predicted_per_second":44.269334631900485}}
+0.22.327.518 I slot print_timing: id  1 | task 169 | prompt eval time =      48.68 ms /     4 tokens (   12.17 ms per token,    82.17 tokens per second)
+0.22.327.531 I slot print_timing: id  1 | task 169 |        eval time =     766.56 ms /    36 tokens (   21.90 ms per token,    45.66 tokens per second)
+0.22.327.533 I slot print_timing: id  1 | task 169 |       total time =     815.24 ms /    40 tokens
+0.22.327.535 I slot print_timing: id  1 | task 169 |    graphs reused =        191
+0.22.327.536 I slot print_timing: id  1 | task 169 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.22.327.573 I slot      release: id  1 | task 169 | stop processing: n_tokens = 216, truncated = 0
+0.22.396.570 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.885 (> 0.100 thold), f_keep = 1.000
+0.22.397.020 I slot launch_slot_: id  1 | task 206 | processing task, is_child = 0
+0.23.268.769 I slot print_timing: id  1 | task 206 | prompt eval time =     198.72 ms /    28 tokens (    7.10 ms per token,   140.90 tokens per second)
+0.23.268.786 I slot print_timing: id  1 | task 206 |        eval time =     673.00 ms /    31 tokens (   22.43 ms per token,    44.58 tokens per second)
+0.23.268.788 I slot print_timing: id  1 | task 206 |       total time =     871.71 ms /    59 tokens
+0.23.268.790 I slot print_timing: id  1 | task 206 |    graphs reused =        218
+0.23.268.791 I slot print_timing: id  1 | task 206 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.23.268.833 I slot      release: id  1 | task 206 | stop processing: n_tokens = 274, truncated = 0
+0.23.309.411 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.324 (> 0.100 thold), f_keep = 0.040
+0.23.330.193 I slot launch_slot_: id  1 | task 239 | processing task, is_child = 0
+0.24.223.728 I slot print_timing: id  1 | task 239 | prompt eval time =     353.19 ms /    34 tokens (   10.39 ms per token,    96.27 tokens per second)
+0.24.223.738 I slot print_timing: id  1 | task 239 |        eval time =     540.29 ms /    23 tokens (   24.56 ms per token,    40.72 tokens per second)
+0.24.223.740 I slot print_timing: id  1 | task 239 |       total time =     893.48 ms /    57 tokens
+0.24.223.741 I slot print_timing: id  1 | task 239 |    graphs reused =        239
+0.24.223.742 I slot print_timing: id  1 | task 239 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.24.223.769 I slot      release: id  1 | task 239 | stop processing: n_tokens = 56, truncated = 0
+0.24.264.951 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.314 (> 0.100 thold), f_keep = 0.286
+0.24.278.350 I slot launch_slot_: id  1 | task 265 | processing task, is_child = 0
+0.24.751.469 I slot print_timing: id  1 | task 265 | prompt eval time =     314.96 ms /    38 tokens (    8.29 ms per token,   120.65 tokens per second)
+0.24.751.475 I slot print_timing: id  1 | task 265 |        eval time =     158.12 ms /     8 tokens (   22.59 ms per token,    44.27 tokens per second)
+0.24.751.477 I slot print_timing: id  1 | task 265 |       total time =     473.08 ms /    46 tokens
+0.24.751.478 I slot print_timing: id  1 | task 265 |    graphs reused =        245
+0.24.751.479 I slot print_timing: id  1 | task 265 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.24.751.501 I slot      release: id  1 | task 265 | stop processing: n_tokens = 58, truncated = 0
+server stopped

@@ -1,0 +1,21 @@
+0.00.088.019 I srv  llama_server: initializing ...
+0.00.088.033 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.088.227 I srv  init_listene: The UI is disabled
+0.00.088.230 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.088.350 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.101.527 I srv    load_model: loading model 'C:\workspace\models\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+0.13.672.153 I cmn          init: llama threadpool init, n_threads = 16
+0.13.922.088 I common_speculative_init_result: creating MTP draft context against the target model 'C:\workspace\models\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+0.13.947.029 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'
+0.15.420.153 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.15.420.223 I srv  server_run_i: model loaded
+0.15.423.033 I srv  server_on_li: listening on http://127.0.0.1:8161
+0.17.015.901 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.17.015.969 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.20.346.903 I slot print_timing: id  0 | task 0 | prompt eval time =    1158.52 ms /     7 tokens (  165.50 ms per token,     6.04 tokens per second)
+0.20.346.915 I slot print_timing: id  0 | task 0 |        eval time =    2172.34 ms /   128 tokens (   17.11 ms per token,    58.46 tokens per second)
+0.20.346.917 I slot print_timing: id  0 | task 0 |       total time =    3330.85 ms /   135 tokens
+0.20.346.919 I slot print_timing: id  0 | task 0 |    graphs reused =         46
+0.20.346.920 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.20.346.929 I slot print_timing: id  0 | task 0 | draft acceptance = 0.55634 (   79 accepted /   142 generated), mean len =  2.65
+0.20.350.798 I slot      release: id  0 | task 0 | stop processing: n_tokens = 134, truncated = 0

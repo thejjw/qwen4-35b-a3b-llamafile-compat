@@ -1,0 +1,21 @@
+0.00.088.985 I srv  llama_server: initializing ...
+0.00.088.999 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.089.209 I srv  init_listene: The UI is disabled
+0.00.089.214 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.089.337 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.098.330 I srv    load_model: loading model 'C:\workspace\models\Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+0.13.717.128 I cmn          init: llama threadpool init, n_threads = 16
+0.13.814.133 I common_speculative_init_result: loading draft model 'C:\workspace\models\mtp-Qwen4-35B-A3B-Q8_0.gguf'
+0.15.034.523 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'
+0.16.077.515 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.16.077.571 I srv  server_run_i: model loaded
+0.16.080.223 I srv  server_on_li: listening on http://127.0.0.1:8162
+0.17.026.277 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.17.026.346 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.19.417.388 I slot print_timing: id  0 | task 0 | prompt eval time =     225.43 ms /     7 tokens (   32.20 ms per token,    31.05 tokens per second)
+0.19.417.400 I slot print_timing: id  0 | task 0 |        eval time =    2165.52 ms /   128 tokens (   17.05 ms per token,    58.65 tokens per second)
+0.19.417.401 I slot print_timing: id  0 | task 0 |       total time =    2390.95 ms /   135 tokens
+0.19.417.403 I slot print_timing: id  0 | task 0 |    graphs reused =         42
+0.19.417.404 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.19.417.413 I slot print_timing: id  0 | task 0 | draft acceptance = 0.63359 (   83 accepted /   131 generated), mean len =  2.89
+0.19.417.490 I slot      release: id  0 | task 0 | stop processing: n_tokens = 134, truncated = 0
